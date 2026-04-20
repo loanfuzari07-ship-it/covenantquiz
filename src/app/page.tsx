@@ -46,9 +46,27 @@ const PreQuizScreen = ({ onStartQuiz }: { onStartQuiz: () => void }) => {
         </p>
         <div className="flex items-center gap-2.5 bg-surface rounded-lg p-[10px_12px] mb-[18px]">
           <div className="flex">
-            <div className="w-[26px] h-[26px] rounded-full border-2 border-bg bg-primary flex items-center justify-center text-primary-foreground text-[9px] font-medium -mr-[7px]">S</div>
-            <div className="w-[26px] h-[26px] rounded-full border-2 border-bg bg-accent-dark flex items-center justify-center text-primary-foreground text-[9px] font-medium -mr-[7px]">M</div>
-            <div className="w-[26px] h-[26px] rounded-full border-2 border-bg bg-[#BA7517] flex items-center justify-center text-primary-foreground text-[9px] font-medium">R</div>
+            <Image
+              src="https://i.imgur.com/hVkEhuV.png"
+              alt="User photo"
+              width={26}
+              height={26}
+              className="w-[26px] h-[26px] rounded-full border-2 border-card object-cover -mr-[7px]"
+            />
+            <Image
+              src="https://i.imgur.com/lImMeno.png"
+              alt="User photo"
+              width={26}
+              height={26}
+              className="w-[26px] h-[26px] rounded-full border-2 border-card object-cover -mr-[7px]"
+            />
+            <Image
+              src="https://i.imgur.com/T2517SZ.png"
+              alt="User photo"
+              width={26}
+              height={26}
+              className="w-[26px] h-[26px] rounded-full border-2 border-card object-cover"
+            />
           </div>
           <p className="text-xs text-text-secondary leading-snug">
             <strong className="text-text-primary">14,382 women</strong> took this assessment this month
