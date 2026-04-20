@@ -302,7 +302,7 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
 
       <div className="bg-secondary border-l-[3px] border-primary rounded-r-lg p-3 mb-3.5 flex items-start gap-3">
         <Image
-            src="https://i.imgur.com/mpZ88ly.png"
+            src="https://i.imgur.com/p4iODtf.png"
             alt="Testimonial author"
             width={40}
             height={40}
@@ -382,3 +382,5 @@ export default function CovenantPathQuiz() {
     </main>
   );
 }
+
+    
