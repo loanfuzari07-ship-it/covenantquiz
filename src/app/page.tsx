@@ -28,7 +28,7 @@ const PreQuizScreen = ({ onStartQuiz }: { onStartQuiz: () => void }) => {
             alt={heroImage.description}
             width={480}
             height={160}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-top"
             data-ai-hint={heroImage.imageHint}
           />
         ) : (
