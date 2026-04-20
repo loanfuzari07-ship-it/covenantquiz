@@ -29,7 +29,7 @@ const PreQuizScreen = ({ onStartQuiz }: { onStartQuiz: () => void }) => {
             width={480}
             height={160}
             className="w-full h-auto"
-            style={{ objectFit: 'cover', objectPosition: 'center 40%' }}
+            style={{ objectFit: 'cover', objectPosition: 'center 30%' }}
             data-ai-hint={heroImage.imageHint}
           />
         ) : (
@@ -269,7 +269,7 @@ const ScoreBar = ({ label, status, color, fillPercent }: { label: string, status
   );
 };
 
-const ResultScreen = ({ answers }: { answers: Answers }) => {
+const ResultScreen = ({ answers, onWatchVideo }: { answers: Answers; onWatchVideo: () => void }) => {
   const q3Answer = answers['q3'];
   const isAffairVersion = q3Answer === 0 || q3Answer === 1;
 
@@ -321,12 +321,29 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
       </div>
 
       <button
-        onClick={() => alert('VSL goes here')}
+        onClick={onWatchVideo}
         className="w-full p-[15px] bg-primary text-primary-foreground font-inter text-sm font-medium rounded-[8px] cursor-pointer hover:bg-accent-dark transition-colors duration-200"
       >
         Watch your personalized restoration plan
       </button>
       <p className="text-xs text-muted-foreground text-center mt-2">4 minutes · No obligation</p>
+    </div>
+  );
+};
+
+const VSLScreen = () => {
+  return (
+    <div className="bg-card p-[24px_20px]">
+      <h2 className="font-headline text-[22px] font-semibold text-text-primary text-center leading-[1.3] mb-2">
+        Your Covenant Protocol Is Ready
+      </h2>
+      <p className="text-[13px] text-text-secondary text-center mb-6">
+        Watch this short video before you do anything else.
+      </p>
+      <div id="vturb-embed"></div>
+      <p className="text-[11px] text-muted-foreground text-center mt-4">
+        Sound on for the best experience
+      </p>
     </div>
   );
 };
@@ -350,6 +367,8 @@ export default function CovenantPathQuiz() {
   
   const handleLoadingComplete = () => setScreen('result');
 
+  const handleWatchVideo = () => setScreen('vsl');
+
   const renderScreen = () => {
     switch (screen) {
       case 'prequiz':
@@ -359,7 +378,9 @@ export default function CovenantPathQuiz() {
       case 'loading':
         return <LoadingScreen onLoadingComplete={handleLoadingComplete} />;
       case 'result':
-        return <ResultScreen answers={answers} />;
+        return <ResultScreen answers={answers} onWatchVideo={handleWatchVideo} />;
+      case 'vsl':
+        return <VSLScreen />;
       default:
         return <PreQuizScreen onStartQuiz={handleStartQuiz} />;
     }
