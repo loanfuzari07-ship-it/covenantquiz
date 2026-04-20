@@ -4,40 +4,46 @@
 
 @layer base {
   :root {
-    --bg: 30 25% 97%;
+    --background: 30 25% 97%;
+    --foreground: 60 2% 17%;
+    
     --card: 0 0% 100%;
+    --card-foreground: 60 2% 17%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 60 2% 17%;
+    
+    --primary: 15 68% 52%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 16 71% 95%;
+    --secondary-foreground: 15 68% 52%;
+
+    --muted: 45 4% 52%;
+    --muted-foreground: 50 3% 36%;
+
     --accent: 15 68% 52%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 48 11% 80%;
+    --input: 48 11% 80%;
+    --ring: 15 68% 52%;
+    
+    --radius: 0.5rem;
+
+    /* Custom variables from original app */
     --accent-dark: 16 70% 36%;
     --accent-light: 16 71% 95%;
     --text-primary: 60 2% 17%;
     --text-secondary: 50 3% 36%;
     --text-muted: 45 4% 52%;
-    --border: 48 11% 80%;
     --success: 86 61% 36%;
     --success-bg: 85 47% 90%;
     --bar-bg: 36 25% 87%;
     --surface: 36 31% 92%;
-
-    --background: var(--bg);
-    --foreground: var(--text-primary);
-    --card: var(--card);
-    --card-foreground: var(--text-primary);
-    --popover: var(--card);
-    --popover-foreground: var(--text-primary);
-    --primary: var(--accent);
-    --primary-foreground: 0 0% 100%;
-    --secondary: var(--accent-light);
-    --secondary-foreground: var(--accent);
-    --muted: var(--text-muted);
-    --muted-foreground: var(--text-secondary);
-    --accent: var(--accent);
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: var(--border);
-    --input: var(--border);
-    --ring: var(--accent);
-    --radius: 0.5rem;
   }
 
   .dark {
