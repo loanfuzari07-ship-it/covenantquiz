@@ -11,7 +11,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        headline: ['Lora', 'serif'],
         code: ['monospace'],
       },
       colors: {
@@ -48,6 +48,19 @@ export default {
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',
+        'cs-bg': 'hsl(var(--bg))',
+        'cs-card': 'hsl(var(--card))',
+        'cs-accent': 'hsl(var(--accent))',
+        'cs-accent-dark': 'hsl(var(--accent-dark))',
+        'cs-accent-light': 'hsl(var(--accent-light))',
+        'cs-text-primary': 'hsl(var(--text-primary))',
+        'cs-text-secondary': 'hsl(var(--text-secondary))',
+        'cs-text-muted': 'hsl(var(--text-muted))',
+        'cs-border': 'hsl(var(--border))',
+        'cs-success': 'hsl(var(--success))',
+        'cs-success-bg': 'hsl(var(--success-bg))',
+        'cs-bar-bg': 'hsl(var(--bar-bg))',
+        'cs-surface': 'hsl(var(--surface))',
         chart: {
           '1': 'hsl(var(--chart-1))',
           '2': 'hsl(var(--chart-2))',
@@ -88,10 +101,15 @@ export default {
             height: '0',
           },
         },
+        'fade-in-up': {
+          '0%': { opacity: '0', transform: 'translateY(8px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'fade-in-up': 'fade-in-up 0.3s ease-out forwards',
       },
     },
   },

@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prequiz-hero",
+      "description": "A woman looking out a window with warm light.",
+      "imageUrl": "https://picsum.photos/seed/quiz-hero/480/160",
+      "imageHint": "woman alone"
+    }
+  ]
 }
