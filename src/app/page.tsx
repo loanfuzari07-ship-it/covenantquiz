@@ -281,7 +281,8 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
     testimonialQuote: isAffairVersion ?
       "I found out about the affair on a Tuesday. I started the protocol that same night. Three months later we were in marriage counseling together. His idea." :
       "My husband had completely checked out. Six weeks after I started the protocol, he initiated a real conversation for the first time in two years.",
-    testimonialAuthor: isAffairVersion ? "Rachel K., Georgia. Covenant Breach Active Stage." : "Sarah M., Texas. Covenant Disconnection Stage 2.",
+    testimonialAuthor: isAffairVersion ? "Rachel K., Georgia. Covenant Breach Active Stage." : "Suzan M., Texas. Covenant Disconnection Stage 2.",
+    testimonialImage: isAffairVersion ? "https://i.imgur.com/p4iODtf.png" : "https://i.imgur.com/cjj2NoG.png",
     bridgeBody: isAffairVersion ?
       "Covenant Breach responds to a very specific spiritual intervention. And it works even when <span style='color:hsl(var(--primary)); font-weight:500;'>you are the only one willing to try</span>. In the next few minutes we will show you exactly what that looks like. And why women in your exact situation have used it to restore what felt completely lost." :
       "Covenant Disconnection responds to a very specific approach. Spiritual and relational. And it works even when <span style='color:hsl(var(--primary)); font-weight:500;'>you are the only one willing to try</span>. In the next few minutes we will show you exactly what that approach looks like. And why it has worked for thousands of women in your exact situation."
@@ -302,7 +303,7 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
 
       <div className="bg-secondary border-l-[3px] border-primary rounded-r-lg p-3 mb-3.5 flex items-start gap-3">
         <Image
-            src="https://i.imgur.com/p4iODtf.png"
+            src={content.testimonialImage}
             alt="Testimonial author"
             width={40}
             height={40}
