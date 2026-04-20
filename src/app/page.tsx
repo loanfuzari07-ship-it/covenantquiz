@@ -13,8 +13,13 @@ const heroImage = PlaceHolderImages.find(img => img.id === 'prequiz-hero');
 const PreQuizScreen = ({ onStartQuiz }: { onStartQuiz: () => void }) => {
   return (
     <div className="bg-card">
-      <div className="bg-surface text-center py-[9px] px-4">
-        <span className="text-xs text-muted-foreground tracking-[0.05em]">covenantquiz.com</span>
+      <div className="bg-surface flex items-center justify-center gap-[6px] py-[9px] px-4">
+        <div className="relative w-[10px] h-[9px] border-[1.5px] border-text-muted rounded-[2px]">
+          <div className="absolute top-[-6px] left-0 w-[6px] h-[5px] border-[1.5px] border-text-muted rounded-t-[3px] border-b-0"></div>
+        </div>
+        <span className="text-[11px] text-text-muted tracking-[0.03em]">
+          Your answers are 100% private and confidential.
+        </span>
       </div>
       <div className="w-full h-40 bg-[#e4ddd4] flex items-center justify-center">
         {heroImage ? (
