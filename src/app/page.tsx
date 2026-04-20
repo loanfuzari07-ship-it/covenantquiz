@@ -14,21 +14,22 @@ const PreQuizScreen = ({ onStartQuiz }: { onStartQuiz: () => void }) => {
   return (
     <div className="bg-card">
       <div className="bg-surface flex items-center justify-center gap-[6px] py-[9px] px-4">
-        <div className="relative w-[10px] h-[9px] border-[1.5px] border-text-muted rounded-[2px]">
-          <div className="absolute top-[-6px] left-0 w-[6px] h-[5px] border-[1.5px] border-text-muted rounded-t-[3px] border-b-0"></div>
+        <div className="relative w-[10px] h-[9px] border-[1.5px] border-solid border-muted rounded-[2px]">
+          <div className="absolute top-[-6px] left-0 w-[6px] h-[5px] border-[1.5px] border-solid border-muted rounded-t-[3px] border-b-0"></div>
         </div>
-        <span className="text-[11px] text-text-muted tracking-[0.03em]">
+        <span className="text-[11px] text-muted tracking-[0.03em]">
           Your answers are 100% private and confidential.
         </span>
       </div>
-      <div className="w-full h-40 bg-[#e4ddd4] flex items-center justify-center">
+      <div className="w-full h-40 bg-[#e4ddd4] flex items-center justify-center overflow-hidden">
         {heroImage ? (
            <Image
             src={heroImage.imageUrl}
             alt={heroImage.description}
             width={480}
             height={160}
-            className="w-full h-full object-cover object-center"
+            className="w-full h-auto"
+            style={{ objectFit: 'cover', objectPosition: 'center 40%' }}
             data-ai-hint={heroImage.imageHint}
           />
         ) : (
@@ -88,7 +89,7 @@ const OptionCard = ({ text, isSelected, onClick }: { text: string, isSelected: b
       >
         <div className={`w-[7px] h-[7px] rounded-full bg-white transition-opacity duration-150 ${isSelected ? 'opacity-100' : 'opacity-0'}`} />
       </div>
-      <span className={`text-[13px] leading-snug font-inter ${isSelected ? 'text-accent-dark' : 'text-[#444441]'}`}>
+      <span className={`text-[13px] leading-snug font-inter ${isSelected ? 'text-accent-dark' : 'text-text-primary'}`}>
         {text}
       </span>
     </div>
@@ -115,7 +116,6 @@ const QuizScreen = ({ onComplete }: { onComplete: (answers: Answers) => void }) 
 
     setShowValidation(false);
     setValidationMessage(null);
-    setShowNext(false);
 
     if (validation) {
       setTimeout(() => {
@@ -282,9 +282,18 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
         <ScoreBar label="Restoration potential" status="Strong" color="hsl(var(--success))" fillPercent={83} />
       </div>
 
-      <div className="bg-secondary border-l-[3px] border-primary rounded-r-lg p-3 mb-3.5">
-        <p className="text-xs italic text-accent-dark leading-relaxed mb-1.5">"{content.testimonialQuote}"</p>
-        <p className="text-xs font-medium text-accent-dark">{content.testimonialAuthor}</p>
+      <div className="bg-secondary border-l-[3px] border-primary rounded-r-lg p-3 mb-3.5 flex items-start gap-3">
+        <Image
+            src="https://i.imgur.com/mpZ88ly.png"
+            alt="Testimonial author"
+            width={40}
+            height={40}
+            className="rounded-full object-cover"
+        />
+        <div>
+            <p className="text-xs italic text-accent-dark leading-relaxed mb-1.5">"{content.testimonialQuote}"</p>
+            <p className="text-xs font-medium text-accent-dark">{content.testimonialAuthor}</p>
+        </div>
       </div>
 
       <div className="bg-white border-[0.5px] border-border rounded-[10px] p-[13px] mb-4">
