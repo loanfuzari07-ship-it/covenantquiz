@@ -14,10 +14,10 @@ const PreQuizScreen = ({ onStartQuiz }: { onStartQuiz: () => void }) => {
   return (
     <div className="bg-card">
       <div className="bg-surface flex items-center justify-center gap-[6px] py-[9px] px-4">
-        <div className="relative w-[10px] h-[9px] border-[1.5px] border-solid border-muted rounded-[2px]">
-          <div className="absolute top-[-6px] left-0 w-[6px] h-[5px] border-[1.5px] border-solid border-muted rounded-t-[3px] border-b-0"></div>
+        <div className="relative w-[10px] h-[9px] border-[1.5px] border-solid border-text-muted rounded-[2px]">
+          <div className="absolute top-[-6px] left-0 w-[6px] h-[5px] border-[1.5px] border-solid border-text-muted rounded-t-[3px] border-b-0"></div>
         </div>
-        <span className="text-[11px] text-muted tracking-[0.03em]">
+        <span className="text-[11px] text-text-muted tracking-[0.03em]">
           Your answers are 100% private and confidential.
         </span>
       </div>
@@ -217,7 +217,7 @@ const QuizScreen = ({ onComplete }: { onComplete: (answers: Answers) => void }) 
           </div>
         )}
       </div>
-      <div id="continue-area" className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] p-[16px_20px] bg-gradient-to-t from-bg from-70% to-transparent">
+      <div id="continue-area" className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] p-[16px_20px] bg-gradient-to-t from-background from-70% to-transparent">
         {showNext && (
           <button
             id="btn-continue"
@@ -282,7 +282,7 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
       "I found out about the affair on a Tuesday. I started the protocol that same night. Three months later we were in marriage counseling together. His idea." :
       "My husband had completely checked out. Six weeks after I started the protocol, he initiated a real conversation for the first time in two years.",
     testimonialAuthor: isAffairVersion ? "Rachel K., Georgia. Covenant Breach Active Stage." : "Suzan M., Texas. Covenant Disconnection Stage 2.",
-    testimonialImage: isAffairVersion ? "https://i.imgur.com/p4iODtf.png" : "https://i.imgur.com/cjj2NoG.png",
+    testimonialImage: isAffairVersion ? "https://i.imgur.com/NjGouAU.png" : "https://i.imgur.com/cjj2NoG.png",
     bridgeBody: isAffairVersion ?
       "Covenant Breach responds to a very specific spiritual intervention. And it works even when <span style='color:hsl(var(--primary)); font-weight:500;'>you are the only one willing to try</span>. In the next few minutes we will show you exactly what that looks like. And why women in your exact situation have used it to restore what felt completely lost." :
       "Covenant Disconnection responds to a very specific approach. Spiritual and relational. And it works even when <span style='color:hsl(var(--primary)); font-weight:500;'>you are the only one willing to try</span>. In the next few minutes we will show you exactly what that approach looks like. And why it has worked for thousands of women in your exact situation."
@@ -367,14 +367,14 @@ export default function CovenantPathQuiz() {
 
   if (!isClient) {
     return (
-      <div className="bg-bg min-h-screen flex items-center justify-center">
+      <div className="bg-background min-h-screen flex items-center justify-center">
         <div className="spinner w-11 h-11 rounded-full border-2 border-bar-bg border-t-2 border-t-primary"></div>
       </div>
     );
   }
 
   return (
-    <main className="bg-bg min-h-screen font-body">
+    <main className="bg-background min-h-screen font-body">
       <div className="max-w-[480px] mx-auto">
         <div key={screen} className="animate-fade-in-up">
           {renderScreen()}
@@ -383,5 +383,3 @@ export default function CovenantPathQuiz() {
     </main>
   );
 }
-
-    
