@@ -282,7 +282,7 @@ const ResultScreen = ({ answers }: { answers: Answers }) => {
       "I found out about the affair on a Tuesday. I started the protocol that same night. Three months later we were in marriage counseling together. His idea." :
       "My husband had completely checked out. Six weeks after I started the protocol, he initiated a real conversation for the first time in two years.",
     testimonialAuthor: isAffairVersion ? "Rachel K., Georgia. Covenant Breach Active Stage." : "Suzan M., Texas. Covenant Disconnection Stage 2.",
-    testimonialImage: isAffairVersion ? "https://i.imgur.com/NjGouAU.png" : "https://i.imgur.com/cjj2NoG.png",
+    testimonialImage: isAffairVersion ? "https://i.imgur.com/g2rEcdO.jpeg" : "https://i.imgur.com/cjj2NoG.png",
     bridgeBody: isAffairVersion ?
       "Covenant Breach responds to a very specific spiritual intervention. And it works even when <span style='color:hsl(var(--primary)); font-weight:500;'>you are the only one willing to try</span>. In the next few minutes we will show you exactly what that looks like. And why women in your exact situation have used it to restore what felt completely lost." :
       "Covenant Disconnection responds to a very specific approach. Spiritual and relational. And it works even when <span style='color:hsl(var(--primary)); font-weight:500;'>you are the only one willing to try</span>. In the next few minutes we will show you exactly what that approach looks like. And why it has worked for thousands of women in your exact situation."
