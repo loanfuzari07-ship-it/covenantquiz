@@ -332,6 +332,18 @@ const ResultScreen = ({ answers, onWatchVideo }: { answers: Answers; onWatchVide
 };
 
 const VSLScreen = () => {
+  useEffect(() => {
+    const scriptId = 'vturb-player-script';
+    if (document.getElementById(scriptId)) {
+      return;
+    }
+    const s = document.createElement("script");
+    s.id = scriptId;
+    s.src = "https://scripts.converteai.net/15c55340-cc1a-4abb-9c8a-da5918cd9642/players/69e920ec0b351269d470ea54/v4/player.js";
+    s.async = true;
+    document.head.appendChild(s);
+  }, []);
+
   return (
     <div className="bg-card p-[24px_20px]">
       <h2 className="font-headline text-[22px] font-semibold text-text-primary text-center leading-[1.3] mb-2">
@@ -340,10 +352,7 @@ const VSLScreen = () => {
       <p className="text-[13px] text-text-secondary text-center mb-6">
         Watch this short video before you do anything else.
       </p>
-      <div id="vturb-embed"></div>
-      <p className="text-[11px] text-muted-foreground text-center mt-4">
-        Sound on for the best experience
-      </p>
+      <div id="vturb-embed" dangerouslySetInnerHTML={{ __html: '<vturb-smartplayer id="vid-69e920ec0b351269d470ea54" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"></vturb-smartplayer>' }} />
     </div>
   );
 };
